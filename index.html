@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Desenvolvedor Criativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <header class="header">
+        <a href="#" class="logo">Portfólio<span class="dot">.</span></a>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Início</a>
+            <a href="#about">Sobre</a>
+            <a href="#projects">Projetos</a>
+            <a href="#contact">Contato</a>
+        </nav>
+
+        <div class="menu-icon" id="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Olá, eu sou</h3>
+            <h1>Eduardo</h1>
+            <h3>E eu sou um <span class="multiple-text"></span></h3>
+            <p>Transformando ideias em experiências digitais imersivas. Especialista em criar interfaces modernas e funcionais com foco em design e performance.</p>
+            
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/eduardo-pereira-8a682a386/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Cronomibe" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+
+            <a href="#contact" class="btn">Contrate-me</a>
+        </div>
+
+        <div class="home-img">
+            <div class="glowing-circle">
+                <span></span>
+                <span></span>
+                <div class="image">
+                    <!-- Placeholder image, user can replace later -->
+                    <img src="https://via.placeholder.com/500x500/8a2be2/000000?text=Dev" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="https://via.placeholder.com/400x400/8a2be2/000000?text=About" alt="About Me">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">Sobre <span>Mim</span></h2>
+            <h3>Desenvolvedor Frontend & UI Designer</h3>
+            <p>Sou apaixonado por tecnologia e design. Com experiência em desenvolvimento web, crio soluções que não apenas funcionam, mas encantam. Meu foco é entregar código limpo, interfaces intuitivas e animações fluidas que elevam a experiência do usuário.</p>
+            <a href="#" class="btn">Ler Mais</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">Minhas <span>Skills</span></h2>
+        
+        <div class="services-container">
+            <div class="services-box">
+                <i class="fas fa-code"></i>
+                <h3>Desenvolvimento Web</h3>
+                <p>Criação de sites responsivos e rápidos utilizando HTML5, CSS3 e JavaScript moderno.</p>
+                <a href="#" class="btn">Saiba Mais</a>
+            </div>
+
+            <div class="services-box">
+                <i class="fas fa-paint-brush"></i>
+                <h3>UI/UX Design</h3>
+                <p>Design de interfaces atraentes e focadas na experiência do usuário.</p>
+                <a href="#" class="btn">Saiba Mais</a>
+            </div>
+
+            <div class="services-box">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Responsividade</h3>
+                <p>Sites que funcionam perfeitamente em qualquer dispositivo, do mobile ao desktop.</p>
+                <a href="#" class="btn">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+        <h2 class="heading">Meus <span>Projetos</span></h2>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400/1a1a1a/8a2be2?text=Project+1" alt="Project 1">
+                <div class="portfolio-layer">
+                    <h4>Web Design</h4>
+                    <p>Um projeto incrível de web design com animações modernas.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400/1a1a1a/8a2be2?text=Project+2" alt="Project 2">
+                <div class="portfolio-layer">
+                    <h4>App Mobile</h4>
+                    <p>Interface de aplicativo focada em usabilidade e beleza.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400/1a1a1a/8a2be2?text=Project+3" alt="Project 3">
+                <div class="portfolio-layer">
+                    <h4>Dashboard</h4>
+                    <p>Painel administrativo com visualização de dados em tempo real.</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Entre em <span>Contato</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Nome Completo">
+                <input type="email" placeholder="Endereço de Email">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Número de Telefone">
+                <input type="text" placeholder="Assunto do Email">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Sua Mensagem"></textarea>
+            <input type="submit" value="Enviar Mensagem" class="btn">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2023 por SeuNome | Todos os Direitos Reservados.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
